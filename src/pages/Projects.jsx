@@ -5,6 +5,7 @@ import "../pages/Projects.css";
 
 import image1 from "../assets/image1.png";
 import image2 from "../assets/image2.jpeg";
+import stockbridge from "../assets/stockbridge.jpeg";
 
 function Projects() {
   const [filter, setFilter] = useState("All");
@@ -32,16 +33,16 @@ function Projects() {
       demo: "https://shopnow-main.vercel.app/",
       github: "https://github.com/kingranti-sys",
     },
-    // {
-    //   id: 3,
-    //   title: "",
-    //   category: "",
-    //   image: "",
-    //   description: "",
-    //   technologies: [""],
-    //   // demo: "",
-    //   github: "https://github.com/kingranti-sys",
-    // },
+    {
+      id: 3,
+      title: "StockBridge",
+      category: "B2B Website",
+      image: stockbridge,
+      description: "StockBrige like it sounds bridged the gap between Suppliers and Retailers for effective business running and accountability",
+      technologies: ["ReactVite", "Django", "MySQL"],
+      demo: "https://stockbridge.aderanti.name.ng",
+      github: "https://github.com/kingranti-sys",
+    },
     // {
     //   id: 4,
     //   title: "",
