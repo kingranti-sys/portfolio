@@ -36,7 +36,7 @@ function Projects() {
     {
       id: 3,
       title: "StockBridge",
-      category: "B2B Website",
+      category: "Full-Stack",
       image: stockbridge,
       description: "StockBrige like it sounds bridged the gap between Suppliers and Retailers for effective business running and accountability",
       technologies: ["ReactVite", "Django", "MySQL"],
